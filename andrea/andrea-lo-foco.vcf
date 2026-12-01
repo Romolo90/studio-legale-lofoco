@@ -1,0 +1,17 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Lo Foco;Andrea;;Avv.;
+FN:Avv. Andrea Lo Foco
+ORG:Studio Legale Lo Foco
+TITLE:Avvocato\, Ordine degli Avvocati di Roma
+TEL;TYPE=WORK,VOICE:+39 06 3201820
+TEL;TYPE=CELL:+39 333 385 8328
+EMAIL;TYPE=INTERNET,WORK:andrea@studiolegalelofoco.com
+item1.EMAIL;TYPE=INTERNET:andrealofoco@ordineavvocatiroma.org
+item1.X-ABLabel:PEC
+ADR;TYPE=WORK:;;Via Boezio 2/A;Roma;;00193;Italia
+URL;TYPE=WORK:https://studiolegalelofoco.com
+item2.URL:https://linkedin.com/in/andrealofoco
+item2.X-ABLabel:LinkedIn
+NOTE:Diritto dello spettacolo\, cinema e audiovisivo\, diritto d'autore. Riceve su appuntamento.
+END:VCARD
