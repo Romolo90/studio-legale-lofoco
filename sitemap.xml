@@ -15,7 +15,7 @@
   <!-- Italian pages -->
   <url>
     <loc>https://studiolegalelofoco.com/notizie.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
@@ -123,7 +123,7 @@
   </url>
   <url>
     <loc>https://studiolegalelofoco.com/notizie-en.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
@@ -148,6 +148,31 @@
   </url>
 
   <!-- NOVITA: generato da scripts/build-novita.js -->
+  <url>
+    <loc>https://studiolegalelofoco.com/novita/2026-12-01-premio-co-sviluppo-italia-stati-baltici-2026-domande-dgcol-dd-3819.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/novita/2026-11-30-tax-credit-videogiochi-riconosciuti-via-definitiva-crediti-dd-3741.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/novita/2026-11-30-nazionalita-italiana-videogiochi-riconoscimento-dd-3742-3743.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/novita/2026-11-30-tax-credit-riconosciuti-crediti-imposta-preventivi-dd-3721-3725.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/novita/2026-11-30-tax-credit-sale-industrie-tecniche-crediti-finali-dd-3729-3797.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.50</priority>
+  </url>
   <url>
     <loc>https://studiolegalelofoco.com/novita/2026-11-24-legge-cinema-gazzetta-l-214-2026-agenzia-delega-riordino.html</loc>
     <lastmod>2026-11-24</lastmod>
@@ -531,6 +556,31 @@
   <url>
     <loc>https://studiolegalelofoco.com/novita/2026-06-04-piano-potenziamento-sale-cinematografiche-2024-linea-4-giugno-2026.html</loc>
     <lastmod>2026-06-04</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/news/2026-12-01-italy-baltic-states-co-development-award-2026-directorial-decree-3819.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/news/2026-11-30-video-game-tax-credit-final-tax-credits-directorial-decree-3741.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/news/2026-11-30-italian-nationality-video-games-directorial-decrees-3742-3743.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/news/2026-11-30-tax-credit-preliminary-final-tax-credits-directorial-decrees-3721-3725.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/news/2026-11-30-cinema-technical-industries-final-tax-credits-directorial-decrees-3729-3797.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.50</priority>
   </url>
   <url>
