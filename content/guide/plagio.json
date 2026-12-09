@@ -12,7 +12,7 @@
   "author": { "name": "Andrea Lo Foco", "role": "Avvocato", "url": "andrea-lo-foco.html" },
   "datePublished": "2026-11-26",
   "dateModified": "2026-11-26",
-  "verifiedAt": "2026-11-26",
+  "verifiedAt": "2026-12-09",
   "sections": [
     {
       "id": "che-cosa-protegge",
@@ -206,7 +206,7 @@
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633",
       "urlType": "primaria",
       "accessedAt": "2026-11-25",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-09"
     },
     {
       "id": "l132",
@@ -216,7 +216,7 @@
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art25",
       "urlType": "primaria",
       "accessedAt": "2026-11-26",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-09"
     },
     {
       "id": "cc",
@@ -226,7 +226,7 @@
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262",
       "urlType": "primaria",
       "accessedAt": "2026-11-26",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-09"
     },
     {
       "id": "cad",
@@ -236,7 +236,7 @@
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art48",
       "urlType": "primaria",
       "accessedAt": "2026-11-26",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-09"
     },
     {
       "id": "trips",
@@ -246,7 +246,7 @@
       "url": "https://www.wto.org/english/docs_e/legal_e/27-trips_04_e.htm",
       "urlType": "istituzionale",
       "accessedAt": "2026-11-26",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-09"
     },
     {
       "id": "wct",
@@ -256,7 +256,7 @@
       "url": "https://www.wipo.int/wipolex/en/text/295166",
       "urlType": "istituzionale",
       "accessedAt": "2026-11-26",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-09"
     },
     {
       "id": "siae-doi",
@@ -266,7 +266,7 @@
       "url": "https://www.siae.it/it/cosa-facciamo/altri-servizi/deposito-opere-inedite",
       "urlType": "istituzionale",
       "accessedAt": "2026-11-26",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-09"
     }
   ],
   "related": ["repliche-digitali-interpreti"],
