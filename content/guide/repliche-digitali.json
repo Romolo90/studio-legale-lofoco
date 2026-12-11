@@ -180,6 +180,13 @@
           "cite": "DDL S. 1644; PDL C. 3114"
         },
         {
+          "text": "Una prima indicazione arriva dalla riforma del cinema. La L. 214/2026, in vigore dal 9 dicembre 2026, delega il Governo a disciplinare l'uso dei sistemi di intelligenza artificiale nelle opere cinematografiche e audiovisive, garantendo la trasparenza, il consenso per l'utilizzo delle prestazioni artistiche e la tutela dei diritti. È un criterio di delega e non una regola già applicabile, perché tutto dipenderà dai decreti legislativi, attesi entro ventiquattro mesi.",
+          "refs": [
+            "l214"
+          ],
+          "cite": "art. 4, cc. 1 e 2, lett. hh), L. 214/2026"
+        },
+        {
           "text": "In Danimarca il Parlamento ha approvato il 3 dicembre 2026 una modifica della legge sul diritto d'autore che protegge aspetto, voce e altre caratteristiche personali dalle imitazioni digitali realistiche fatte senza consenso, comprese quelle generate con l'intelligenza artificiale. Caricatura, satira, parodia e critica restano in linea di principio escluse, e gli artisti interpreti ottengono una protezione specifica contro le imitazioni digitali delle loro prestazioni.",
           "refs": [
             "dk"
@@ -367,6 +374,16 @@
       "short": "Folketing, L 49 2026-27",
       "url": "https://www.ft.dk/samling/20261/lovforslag/L49/index.htm",
       "urlType": "istituzionale",
+      "accessedAt": "2026-12-11",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "l214",
+      "type": "legge",
+      "citation": "Legge 6 novembre 2026, n. 214, «Disposizioni in materia di cinema», GU Serie generale n. 274 del 24 novembre 2026, art. 4",
+      "short": "L. 214/2026",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-11-06;214",
+      "urlType": "primaria",
       "accessedAt": "2026-12-11",
       "checkedAt": "2026-12-11"
     }
