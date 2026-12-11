@@ -15,7 +15,7 @@
     "url": "andrea-lo-foco-en.html"
   },
   "datePublished": "2026-10-25",
-  "dateModified": "2026-11-03",
+  "dateModified": "2026-12-11",
   "verifiedAt": "2026-10-25",
   "sections": [
     {
@@ -172,11 +172,19 @@
           "cite": "Article 612-quater Criminal Code, introduced by Article 26 Law 132/2025"
         },
         {
-          "text": "Italy currently has no specific right of the artist over their own replica. On 8 October 2026 Denmark presented a bill amending its copyright act to prohibit sharing realistic digital imitations of a person's appearance and voice, with exceptions for parody and satire.",
+          "text": "Italy currently has no specific right of the artist over their own replica. Two bills would move in that direction. Bill S. 1644, communicated to the Senate on 11 September 2025, would give every person an exclusive right over their name, image, voice and facial expression, also when reproduced or simulated by artificial intelligence, but no further step appears after the committee sitting of 10 February 2026. Bill C. 3114, tabled in the Chamber of Deputies on 18 September 2026, amends the Copyright Law and also covers performers' voices and performances, and as of 11 December 2026 it had not yet been assigned to a committee.",
+          "refs": [
+            "s1644",
+            "c3114"
+          ],
+          "cite": "Bill S. 1644; Bill C. 3114"
+        },
+        {
+          "text": "In Denmark, Parliament adopted on 3 December 2026 an amendment to the Copyright Act that protects appearance, voice and other personal characteristics against realistic digital imitations made without consent, including those generated with artificial intelligence. Caricature, satire, parody and criticism are in principle excluded, and performers obtain specific protection against digital imitations of their performances.",
           "refs": [
             "dk"
           ],
-          "cite": "Danish Ministry of Culture, 8 October 2026"
+          "cite": "Folketing, L 49 2026-27"
         }
       ]
     },
@@ -333,17 +341,39 @@
       "checkedAt": "2026-10-25"
     },
     {
-      "id": "dk",
-      "type": "prassi",
-      "citation": "Kulturministeriet (Danish Ministry of Culture), press release of 8 October 2026 on the bill against digital imitations",
-      "short": "Danish Ministry of Culture, 8/10/2026",
-      "url": "https://kum.dk/aktuelt/nyheder/kulturminister-vil-daemme-op-for-delinger-af-digitale-efterligninger-fra-aarsskiftet",
+      "id": "s1644",
+      "type": "legge",
+      "citation": "Italian Senate, 19th legislature, bill S. 1644 (Gelmetti, Mennuni), «Disposizioni per la tutela dell'identità personale nell'uso di tecnologie di intelligenza artificiale», legislative record",
+      "short": "Bill S. 1644",
+      "url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=59522",
       "urlType": "istituzionale",
-      "accessedAt": "2026-10-25",
-      "checkedAt": "2026-10-25"
+      "accessedAt": "2026-12-11",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "c3114",
+      "type": "legge",
+      "citation": "Italian Chamber of Deputies, 19th legislature, bill C. 3114 (Mollicone and others), amending Law no. 633 of 22 April 1941 on image, personal identity, voice and performers' performances, legislative record",
+      "short": "Bill C. 3114",
+      "url": "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3114&sede=&tipo=",
+      "urlType": "istituzionale",
+      "accessedAt": "2026-12-11",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "dk",
+      "type": "legge",
+      "citation": "Folketing (Danish Parliament), bill L 49 2026-27 amending the Copyright Act (protection of personal characteristics), adopted at third reading on 3 December 2026",
+      "short": "Folketing, L 49 2026-27",
+      "url": "https://www.ft.dk/samling/20261/lovforslag/L49/index.htm",
+      "urlType": "istituzionale",
+      "accessedAt": "2026-12-11",
+      "checkedAt": "2026-12-11"
     }
   ],
-  "novitaCorrelate": {"titolo": "^Intelligenza artificiale"},
+  "novitaCorrelate": {
+    "titolo": "^Intelligenza artificiale"
+  },
   "related": [],
   "disclaimer": "This guide is for information only and is not legal advice. The law on artificial intelligence and data protection changes quickly, and the AI Act's application dates have already been amended once. Before signing a contract or starting a project, check the rules in force or contact the firm.",
   "contatto": {

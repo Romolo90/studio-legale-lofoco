@@ -15,7 +15,7 @@
     "url": "andrea-lo-foco.html"
   },
   "datePublished": "2026-10-25",
-  "dateModified": "2026-11-03",
+  "dateModified": "2026-12-11",
   "verifiedAt": "2026-10-25",
   "sections": [
     {
@@ -172,11 +172,19 @@
           "cite": "art. 612-quater c.p., introdotto dall'art. 26 L. 132/2025"
         },
         {
-          "text": "Un diritto specifico dell'artista sulla propria replica, in Italia, oggi manca. La Danimarca ha presentato l'8 ottobre 2026 un disegno di legge che modifica la legge sul diritto d'autore per vietare la diffusione di imitazioni digitali realistiche dell'aspetto e della voce, con eccezioni per parodia e satira.",
+          "text": "Un diritto specifico dell'artista sulla propria replica, in Italia, oggi manca. Due proposte di legge andrebbero in questa direzione. Il disegno di legge S. 1644, comunicato al Senato l'11 settembre 2025, riconoscerebbe a ogni persona un diritto esclusivo su nome, immagine, voce ed espressione facciale anche quando sono riprodotti o simulati con l'intelligenza artificiale, ma dopo la seduta in commissione del 10 febbraio 2026 non risultano altri passaggi. La proposta C. 3114, presentata alla Camera il 18 settembre 2026, interviene sulla legge sul diritto d'autore e riguarda anche la voce e la prestazione degli interpreti, e all'11 dicembre 2026 non era ancora assegnata a una commissione.",
+          "refs": [
+            "s1644",
+            "c3114"
+          ],
+          "cite": "DDL S. 1644; PDL C. 3114"
+        },
+        {
+          "text": "In Danimarca il Parlamento ha approvato il 3 dicembre 2026 una modifica della legge sul diritto d'autore che protegge aspetto, voce e altre caratteristiche personali dalle imitazioni digitali realistiche fatte senza consenso, comprese quelle generate con l'intelligenza artificiale. Caricatura, satira, parodia e critica restano in linea di principio escluse, e gli artisti interpreti ottengono una protezione specifica contro le imitazioni digitali delle loro prestazioni.",
           "refs": [
             "dk"
           ],
-          "cite": "Ministero della Cultura danese, 8 ottobre 2026"
+          "cite": "Folketing, L 49 2026-27"
         }
       ]
     },
@@ -333,17 +341,39 @@
       "checkedAt": "2026-10-25"
     },
     {
-      "id": "dk",
-      "type": "prassi",
-      "citation": "Kulturministeriet (Ministero della Cultura danese), comunicato dell'8 ottobre 2026 sul disegno di legge contro le imitazioni digitali",
-      "short": "Kulturministeriet, 8/10/2026",
-      "url": "https://kum.dk/aktuelt/nyheder/kulturminister-vil-daemme-op-for-delinger-af-digitale-efterligninger-fra-aarsskiftet",
+      "id": "s1644",
+      "type": "legge",
+      "citation": "Senato della Repubblica, XIX legislatura, disegno di legge S. 1644 (Gelmetti, Mennuni), «Disposizioni per la tutela dell'identità personale nell'uso di tecnologie di intelligenza artificiale», scheda dell'iter",
+      "short": "DDL S. 1644",
+      "url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=59522",
       "urlType": "istituzionale",
-      "accessedAt": "2026-10-25",
-      "checkedAt": "2026-10-25"
+      "accessedAt": "2026-12-11",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "c3114",
+      "type": "legge",
+      "citation": "Camera dei deputati, XIX legislatura, proposta di legge C. 3114 (Mollicone e altri), modifiche alla legge 22 aprile 1941, n. 633, sulla protezione dell'immagine, dell'identità personale, della voce e della prestazione degli artisti interpreti ed esecutori, scheda dell'iter",
+      "short": "PDL C. 3114",
+      "url": "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3114&sede=&tipo=",
+      "urlType": "istituzionale",
+      "accessedAt": "2026-12-11",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "dk",
+      "type": "legge",
+      "citation": "Folketing (Parlamento danese), lovforslag L 49 2026-27, modifica della legge sul diritto d'autore (protezione delle caratteristiche personali), approvato in terza lettura il 3 dicembre 2026",
+      "short": "Folketing, L 49 2026-27",
+      "url": "https://www.ft.dk/samling/20261/lovforslag/L49/index.htm",
+      "urlType": "istituzionale",
+      "accessedAt": "2026-12-11",
+      "checkedAt": "2026-12-11"
     }
   ],
-  "novitaCorrelate": {"titolo": "^Intelligenza artificiale"},
+  "novitaCorrelate": {
+    "titolo": "^Intelligenza artificiale"
+  },
   "related": [],
   "disclaimer": "Questa guida ha scopo informativo e non costituisce parere legale. La disciplina dell'intelligenza artificiale e della protezione dei dati cambia rapidamente, e le date di applicazione dell'AI Act sono già state modificate una volta. Prima di firmare un contratto o di avviare un progetto verifica la disciplina in vigore o contattaci.",
   "contatto": {
