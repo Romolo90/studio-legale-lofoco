@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "plagio",
+  "slug": "plagio-opere",
+  "lang": "it",
+  "status": "review",
+  "title": "Plagio di un'opera. Che cosa protegge la legge e come si prova",
+  "metaTitle": "Plagio di un'opera, che cosa protegge la legge e come si prova | Studio Legale Lo Foco",
+  "metaDescription": "Idee ed espressione, elaborazioni, prova della paternità e della data, azioni e tempi. Una guida sul plagio di sceneggiature, format e opere audiovisive.",
+  "abstract": "Chi pensa di essere stato copiato si chiede per prima cosa se la sua opera era protetta e come dimostrarlo. Chi riceve una contestazione si chiede quanto deve somigliare un'opera perché ci sia violazione. Questa guida spiega che cosa tutela la legge sul diritto d'autore, quali prove contano e quali strumenti esistono, con i punti in cui conviene fermarsi a valutare il caso.",
+  "category": "diritto-autore",
+  "author": { "name": "Andrea Lo Foco", "role": "Avvocato", "url": "andrea-lo-foco.html" },
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "verifiedAt": "2026-12-09",
+  "sections": [
+    {
+      "id": "che-cosa-protegge",
+      "heading": "Che cosa protegge il diritto d'autore",
+      "paragraphs": [
+        {
+          "text": "La legge protegge le opere dell'ingegno umano di carattere creativo, qualunque ne sia la forma di espressione. Fra le opere protette elenca le opere letterarie e drammatiche, a cui si riconducono soggetti e sceneggiature, e le opere dell'arte cinematografica.",
+          "refs": ["lda"],
+          "cite": "artt. 1, c. 1, e 2, nn. 1 e 6, L. 633/1941"
+        },
+        {
+          "text": "Il diritto nasce con la creazione dell'opera. Non servono registrazioni né depositi per acquistarlo, e la legge precisa che l'omissione del deposito non pregiudica il diritto d'autore.",
+          "refs": ["lda"],
+          "cite": "artt. 6 e 106, c. 1, L. 633/1941"
+        },
+        {
+          "text": "Si protegge l'espressione, non l'idea. Lo affermano in modo esplicito l'Accordo TRIPS e il Trattato OMPI sul diritto d'autore, e la legge italiana lo scrive per i programmi per elaboratore. Un tema, uno spunto narrativo o un'ambientazione, presi da soli, di regola non bastano a fondare una pretesa. Contano il modo in cui sono sviluppati, la struttura, i personaggi, le scene e i dialoghi.",
+          "refs": ["trips", "wct", "lda"],
+          "cite": "art. 9, par. 2, TRIPS; art. 2 WCT; art. 2, n. 8, L. 633/1941"
+        },
+        {
+          "text": "Dal 10 ottobre 2025 la legge precisa che sono protette anche le opere create con l'ausilio di strumenti di intelligenza artificiale, purché siano il risultato del lavoro intellettuale dell'autore. Chi usa questi strumenti fa bene a conservare traccia del proprio contributo creativo, perché è quello che la legge tutela.",
+          "refs": ["l132", "lda"],
+          "cite": "art. 1, c. 1, L. 633/1941, modificato dall'art. 25 L. 132/2025"
+        }
+      ]
+    },
+    {
+      "id": "plagio-elaborazione",
+      "heading": "Plagio, elaborazione e libera ispirazione",
+      "paragraphs": [
+        {
+          "text": "La parola «plagio» non compare nella legge sul diritto d'autore. Indica l'appropriazione, in tutto o in parte, di un'opera altrui presentata come propria, e la legge vi reagisce con le azioni a tutela dei diritti economici e con il diritto dell'autore di rivendicare la paternità dell'opera.",
+          "refs": ["lda"],
+          "cite": "artt. 20 e 156 ss. L. 633/1941"
+        },
+        {
+          "text": "Trasformare un'opera altrui è un'elaborazione. Le elaborazioni creative sono protette, ma senza pregiudizio dei diritti sull'opera originaria, e il diritto di elaborare spetta all'autore. Un adattamento o una trasformazione non autorizzati rischiano quindi di violare i diritti dell'autore anche quando contengono un apporto creativo nuovo.",
+          "refs": ["lda"],
+          "cite": "artt. 4 e 18, c. 2, L. 633/1941"
+        },
+        {
+          "text": "Sono liberi il riassunto, la citazione e la riproduzione di brani o di parti di un'opera per critica o discussione, nei limiti giustificati da questi fini e purché non facciano concorrenza all'utilizzazione economica dell'opera.",
+          "refs": ["lda"],
+          "cite": "art. 70, c. 1, L. 633/1941"
+        },
+        {
+          "text": "Anche il titolo ha una sua tutela. Quando individua l'opera non può essere riprodotto su un'altra opera senza il consenso dell'autore, salvo che le due opere siano di specie o carattere così diversi da escludere ogni possibilità di confusione.",
+          "refs": ["lda"],
+          "cite": "art. 100, cc. 1 e 2, L. 633/1941"
+        },
+        {
+          "text": "Il confronto fra due opere è un esame tecnico. Si guardano gli elementi espressivi e la loro combinazione, non le somiglianze di genere o i luoghi comuni del racconto, e spesso serve un consulente che metta a confronto testi o sequenze in modo ordinato.",
+          "refs": [],
+          "noSourceReason": "descrizione di metodo, nessun dato normativo"
+        }
+      ]
+    },
+    {
+      "id": "prova",
+      "heading": "Come si prova chi è l'autore e da quando",
+      "paragraphs": [
+        {
+          "text": "Si presume autore, salvo prova contraria, chi è indicato come tale nell'opera nelle forme d'uso, oppure chi è annunciato come tale nella recitazione, esecuzione, rappresentazione o radiodiffusione dell'opera.",
+          "refs": ["lda"],
+          "cite": "art. 8, c. 1, L. 633/1941"
+        },
+        {
+          "text": "Per un'opera non ancora pubblicata la prova decisiva è spesso la data. La SIAE offre il deposito delle opere inedite, aperto anche ai non iscritti, che rilascia un'attestazione dell'esistenza dell'opera al momento della registrazione. Il deposito non comporta alcuna valutazione sulla tutelabilità dell'opera e dura cinque anni, rinnovabili finché l'opera resta inedita.",
+          "refs": ["siae-doi"]
+        },
+        {
+          "text": "Una data opponibile si può ottenere anche con la posta elettronica certificata. Data e ora di trasmissione e di ricezione di un documento inviato con PEC conforme alle regole tecniche sono opponibili ai terzi. Conviene allegare la versione completa dell'opera e conservare le ricevute.",
+          "refs": ["cad"],
+          "cite": "art. 48, c. 3, D.Lgs. 82/2005"
+        },
+        {
+          "text": "Oltre alle attestazioni conviene conservare in modo ordinato le versioni datate dell'opera, le mail con cui è stata mandata a produttori, editori o emittenti, gli accordi di riservatezza firmati e ogni riscontro ricevuto. Spesso sono queste carte a dimostrare che l'altra parte aveva avuto accesso all'opera.",
+          "refs": [],
+          "noSourceReason": "indicazione pratica sulla conservazione delle prove, nessun dato normativo"
+        }
+      ]
+    },
+    {
+      "id": "primi-passi",
+      "heading": "I primi passi se si sospetta un plagio",
+      "paragraphs": [
+        {
+          "text": "La prima cosa è mettere al sicuro le prove. Copie dell'opera contestata, date di uscita o di messa in onda, materiali promozionali, pagine web e post, ciascuno con la data in cui è stato raccolto.",
+          "refs": [],
+          "noSourceReason": "indicazione pratica, nessun dato normativo"
+        },
+        {
+          "text": "Conviene evitare accuse pubbliche, sui social o alla stampa, prima di una valutazione. Un'accusa infondata o formulata male può esporre chi la fa e indebolire la sua posizione nel confronto con l'altra parte.",
+          "refs": [],
+          "noSourceReason": "avvertimento di prudenza, nessun dato normativo"
+        },
+        {
+          "text": "I tempi contano. Alcune misure, come il blocco cautelare, sono davvero utili solo se chieste prima che l'opera esca o si diffonda, e una reazione tardiva può pesare sulla valutazione dell'urgenza.",
+          "refs": [],
+          "noSourceReason": "avvertimento operativo sui tempi, nessun dato normativo"
+        },
+        {
+          "text": "Va verificato anche chi è titolare dei diritti. Se i diritti economici sono stati ceduti a un produttore o a un editore, le azioni sui diritti di utilizzazione spettano a chi ne è titolare, mentre l'autore conserva in ogni caso il diritto di rivendicare la paternità.",
+          "refs": ["lda"],
+          "cite": "artt. 20, 156, c. 1, e 158, c. 1, L. 633/1941"
+        }
+      ]
+    },
+    {
+      "id": "azioni",
+      "heading": "Le azioni possibili",
+      "paragraphs": [
+        {
+          "text": "Il titolare può chiedere al giudice di accertare la violazione e di vietarne la prosecuzione, anche nei confronti degli intermediari i cui servizi sono usati per violare il diritto. Con l'inibitoria il giudice può fissare una somma per ogni violazione successiva o per ogni ritardo nell'esecuzione.",
+          "refs": ["lda"],
+          "cite": "art. 156, c. 1, L. 633/1941"
+        },
+        {
+          "text": "In via cautelare si può chiedere l'inibitoria e, per salvaguardare le prove, la descrizione, l'accertamento, la perizia o il sequestro di ciò che si ritiene costituisca violazione.",
+          "refs": ["lda"],
+          "cite": "artt. 161, c. 1, e 163, c. 1, L. 633/1941"
+        },
+        {
+          "text": "Per un film, che di regola nasce dal contributo di più persone, c'è un limite da conoscere prima di avviare un'azione. Il sequestro non può essere concesso sulle opere che risultano dal contributo di più persone, salvo i casi di particolare gravità o quando la violazione è imputabile a tutti i coautori. Nei casi particolarmente gravi il giudice può ordinare il sequestro dei proventi dovuti all'autore dell'opera contestata.",
+          "refs": ["lda"],
+          "cite": "art. 161, cc. 2 e 3, L. 633/1941"
+        },
+        {
+          "text": "Il risarcimento si liquida con le regole generali del codice civile. Il lucro cessante tiene conto anche degli utili realizzati con la violazione, e il giudice può liquidare il danno in via forfettaria, almeno sulla base dei diritti che sarebbero stati dovuti per un'autorizzazione. Sono dovuti anche i danni non patrimoniali.",
+          "refs": ["lda"],
+          "cite": "art. 158, cc. 2 e 3, L. 633/1941"
+        },
+        {
+          "text": "Le controversie sul diritto d'autore spettano alle sezioni specializzate in materia di impresa. Alcune violazioni hanno anche rilievo penale, ma la scelta della via penale va valutata con attenzione caso per caso.",
+          "refs": ["lda"],
+          "cite": "artt. 156, c. 3-bis, e 171 ss. L. 633/1941"
+        }
+      ]
+    },
+    {
+      "id": "tempi",
+      "heading": "I tempi da tenere presenti",
+      "paragraphs": [
+        {
+          "text": "I diritti economici durano in generale per tutta la vita dell'autore e per settant'anni dopo la sua morte. Per l'opera cinematografica il termine si calcola dalla morte dell'ultimo sopravvissuto fra il direttore artistico, gli autori della sceneggiatura e del dialogo e l'autore della musica scritta per l'opera.",
+          "refs": ["lda"],
+          "cite": "artt. 25 e 32 L. 633/1941; art. 17, c. 1, L. 52/1996"
+        },
+        {
+          "text": "Il diritto al risarcimento del danno da fatto illecito si prescrive in cinque anni dal giorno in cui il fatto si è verificato. Quando la violazione continua nel tempo il calcolo può essere meno lineare, e conviene non rinviare la valutazione.",
+          "refs": ["cc"],
+          "cite": "art. 2947, c. 1, c.c."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Devo registrare la sceneggiatura prima di mandarla a un produttore?",
+      "a": "Non serve per avere il diritto d'autore, che nasce con la creazione. Serve però a provare la data. Il deposito SIAE delle opere inedite dà un'attestazione dell'esistenza dell'opera in quel momento, e la PEC una data di invio opponibile ai terzi. In ogni caso conviene tenere traccia di quando e a chi l'opera è stata mandata.",
+      "refs": ["lda", "siae-doi", "cad"]
+    },
+    {
+      "q": "Un'idea di format o di serie è protetta?",
+      "a": "L'idea in sé no. È protetto il modo in cui è sviluppata ed espressa. Un progetto descritto in modo dettagliato, con struttura, meccanismi e sviluppo definiti, ha più possibilità di tutela di una semplice idea. Per proteggere l'idea prima di presentarla lo strumento più utile resta un accordo di riservatezza firmato.",
+      "refs": ["trips", "wct"]
+    },
+    {
+      "q": "Quanto deve essere simile un'opera perché sia plagio?",
+      "a": "Non c'è una soglia numerica. Si valuta se l'opera successiva riprende gli elementi creativi e caratterizzanti dell'altra, e non soltanto il tema o elementi comuni al genere. È un giudizio che dipende dal caso concreto e richiede il confronto diretto fra le opere.",
+      "refs": []
+    },
+    {
+      "q": "Ho ricevuto una diffida per plagio, che cosa devo fare?",
+      "a": "Non ignorarla e non rispondere d'impulso. Conviene raccogliere subito la documentazione sulla nascita della propria opera, cioè versioni datate, appunti e scambi con i collaboratori, e far valutare la contestazione prima di qualsiasi replica o modifica dell'opera.",
+      "refs": []
+    },
+    {
+      "q": "Un'opera creata con l'intelligenza artificiale è protetta?",
+      "a": "Sì, se è il risultato del lavoro intellettuale dell'autore. La legge parla di opere dell'ingegno umano, quindi ciò che lo strumento produce senza un apporto creativo dell'autore difficilmente è protetto. Chi usa l'intelligenza artificiale non è al riparo se il risultato riprende elementi creativi di un'opera altrui.",
+      "refs": ["l132", "lda"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lda",
+      "type": "legge",
+      "citation": "Legge 22 aprile 1941, n. 633, artt. 1, 2, 4, 6, 8, 18, 20, 25, 32, 70, 100, 106, 156, 158, 161, 163 e 171, testo vigente su Normattiva (con l'art. 17, comma 1, L. 6 febbraio 1996, n. 52, riportato nel testo vigente)",
+      "short": "L. 633/1941",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633",
+      "urlType": "primaria",
+      "accessedAt": "2026-11-25",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "l132",
+      "type": "legge",
+      "citation": "Legge 23 settembre 2025, n. 132, art. 25 (GU n. 223 del 25 settembre 2025, in vigore dal 10 ottobre 2025)",
+      "short": "L. 132/2025",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art25",
+      "urlType": "primaria",
+      "accessedAt": "2026-11-26",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "cc",
+      "type": "legge",
+      "citation": "Codice civile, art. 2947, comma 1",
+      "short": "c.c.",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262",
+      "urlType": "primaria",
+      "accessedAt": "2026-11-26",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "cad",
+      "type": "legge",
+      "citation": "D.Lgs. 7 marzo 2005, n. 82 (Codice dell'amministrazione digitale), art. 48, comma 3",
+      "short": "D.Lgs. 82/2005",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82~art48",
+      "urlType": "primaria",
+      "accessedAt": "2026-11-26",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "trips",
+      "type": "trattato",
+      "citation": "Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio (TRIPS), art. 9, par. 2, testo ufficiale inglese pubblicato dall'OMC",
+      "short": "TRIPS",
+      "url": "https://www.wto.org/english/docs_e/legal_e/27-trips_04_e.htm",
+      "urlType": "istituzionale",
+      "accessedAt": "2026-11-26",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "wct",
+      "type": "trattato",
+      "citation": "Trattato OMPI sul diritto d'autore (WCT), Ginevra 20 dicembre 1996, art. 2, testo pubblicato dall'OMPI",
+      "short": "WCT",
+      "url": "https://www.wipo.int/wipolex/en/text/295166",
+      "urlType": "istituzionale",
+      "accessedAt": "2026-11-26",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "id": "siae-doi",
+      "type": "prassi",
+      "citation": "SIAE, Deposito Opere Inedite, pagina del servizio",
+      "short": "SIAE",
+      "url": "https://www.siae.it/it/cosa-facciamo/altri-servizi/deposito-opere-inedite",
+      "urlType": "istituzionale",
+      "accessedAt": "2026-11-26",
+      "checkedAt": "2026-12-09"
+    }
+  ],
+  "related": ["repliche-digitali-interpreti"],
+  "disclaimer": "Questa guida ha scopo informativo e non costituisce parere legale. Ogni contestazione di plagio dipende dal confronto concreto fra le opere e dai documenti disponibili. Prima di avviare un'iniziativa o di rispondere a una diffida verifica la tua situazione o contattaci.",
+  "contatto": {
+    "h2": "Parliamo della tua opera",
+    "p1": "Se pensi che un'opera riprenda la tua, o se hai ricevuto una contestazione, il momento utile per un confronto è prima di qualsiasi iniziativa pubblica e prima di rispondere.",
+    "p2pre": "Sull'attività dello Studio in diritto d'autore, vedi la pagina di ",
+    "servizioUrl": "andrea-lo-foco.html",
+    "servizioLabel": "Andrea Lo Foco"
+  }
+}
