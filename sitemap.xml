@@ -15,7 +15,7 @@
   <!-- Italian pages -->
   <url>
     <loc>https://studiolegalelofoco.com/notizie.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://studiolegalelofoco.com/notizie-en.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
@@ -153,6 +153,16 @@
   </url>
 
   <!-- NOVITA: generato da scripts/build-novita.js -->
+  <url>
+    <loc>https://studiolegalelofoco.com/novita/2026-12-16-tax-credit-industrie-tecniche-post-produzione-2025-seconda-dd-4049.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/novita/2026-12-16-tax-credit-musica-sessione-2027-domande-dos-cultura-1-gennaio-dd-2690.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.50</priority>
+  </url>
   <url>
     <loc>https://studiolegalelofoco.com/novita/2026-12-01-premio-co-sviluppo-italia-stati-baltici-2026-domande-dgcol-dd-3819.html</loc>
     <lastmod>2026-12-01</lastmod>
@@ -561,6 +571,16 @@
   <url>
     <loc>https://studiolegalelofoco.com/novita/2026-06-04-piano-potenziamento-sale-cinematografiche-2024-linea-4-giugno-2026.html</loc>
     <lastmod>2026-06-04</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/news/2026-12-16-technical-post-production-industries-tax-directorial-decree-4049.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/news/2026-12-16-music-tax-credit-2027-session-applications-dos-directorial-decree-2690.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.50</priority>
   </url>
   <url>
