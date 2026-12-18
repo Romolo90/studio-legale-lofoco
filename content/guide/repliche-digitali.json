@@ -15,7 +15,7 @@
     "url": "andrea-lo-foco.html"
   },
   "datePublished": "2026-10-25",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-18",
   "verifiedAt": "2026-10-25",
   "sections": [
     {
@@ -172,7 +172,7 @@
           "cite": "art. 612-quater c.p., introdotto dall'art. 26 L. 132/2025"
         },
         {
-          "text": "Un diritto specifico dell'artista sulla propria replica, in Italia, oggi manca. Due proposte di legge andrebbero in questa direzione. Il disegno di legge S. 1644, comunicato al Senato l'11 settembre 2025, riconoscerebbe a ogni persona un diritto esclusivo su nome, immagine, voce ed espressione facciale anche quando sono riprodotti o simulati con l'intelligenza artificiale, ma dopo la seduta in commissione del 10 febbraio 2026 non risultano altri passaggi. La proposta C. 3114, presentata alla Camera il 18 settembre 2026, interviene sulla legge sul diritto d'autore e riguarda anche la voce e la prestazione degli interpreti, e all'11 dicembre 2026 non era ancora assegnata a una commissione.",
+          "text": "Un diritto specifico dell'artista sulla propria replica, in Italia, oggi manca. Due proposte di legge andrebbero in questa direzione. Il disegno di legge S. 1644, comunicato al Senato l'11 settembre 2025, riconoscerebbe a ogni persona un diritto esclusivo su nome, immagine, voce ed espressione facciale anche quando sono riprodotti o simulati con l'intelligenza artificiale, ma dopo la seduta in commissione del 10 febbraio 2026 non risultano altri passaggi. La proposta C. 3114, presentata alla Camera il 18 settembre 2026, interviene sulla legge sul diritto d'autore e riguarda anche la voce e la prestazione degli interpreti, e al 18 dicembre 2026 non era ancora assegnata a una commissione.",
           "refs": [
             "s1644",
             "c3114"
@@ -187,7 +187,7 @@
           "cite": "art. 4, cc. 1 e 2, lett. hh), L. 214/2026"
         },
         {
-          "text": "In Danimarca il Parlamento ha approvato il 3 dicembre 2026 una modifica della legge sul diritto d'autore che protegge aspetto, voce e altre caratteristiche personali dalle imitazioni digitali realistiche fatte senza consenso, comprese quelle generate con l'intelligenza artificiale. Caricatura, satira, parodia e critica restano in linea di principio escluse, e gli artisti interpreti ottengono una protezione specifica contro le imitazioni digitali delle loro prestazioni.",
+          "text": "In Danimarca il Parlamento ha approvato il 3 dicembre 2026 una modifica della legge sul diritto d'autore, divenuta la legge n. 1302 del 15 dicembre 2026, che protegge aspetto, voce e altre caratteristiche personali dalle imitazioni digitali realistiche fatte senza consenso, comprese quelle generate con l'intelligenza artificiale. Caricatura, satira, parodia e critica restano in linea di principio escluse, e gli artisti interpreti ottengono una protezione specifica contro le imitazioni digitali delle loro prestazioni.",
           "refs": [
             "dk"
           ],
@@ -354,8 +354,8 @@
       "short": "DDL S. 1644",
       "url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=59522",
       "urlType": "istituzionale",
-      "accessedAt": "2026-12-11",
-      "checkedAt": "2026-12-11"
+      "accessedAt": "2026-12-18",
+      "checkedAt": "2026-12-18"
     },
     {
       "id": "c3114",
@@ -364,18 +364,18 @@
       "short": "PDL C. 3114",
       "url": "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3114&sede=&tipo=",
       "urlType": "istituzionale",
-      "accessedAt": "2026-12-11",
-      "checkedAt": "2026-12-11"
+      "accessedAt": "2026-12-18",
+      "checkedAt": "2026-12-18"
     },
     {
       "id": "dk",
       "type": "legge",
-      "citation": "Folketing (Parlamento danese), lovforslag L 49 2026-27, modifica della legge sul diritto d'autore (protezione delle caratteristiche personali), approvato in terza lettura il 3 dicembre 2026",
+      "citation": "Folketing (Parlamento danese), lovforslag L 49 2026-27, modifica della legge sul diritto d'autore (protezione delle caratteristiche personali), approvato in terza lettura il 3 dicembre 2026, legge n. 1302 del 15 dicembre 2026",
       "short": "Folketing, L 49 2026-27",
       "url": "https://www.ft.dk/samling/20261/lovforslag/L49/index.htm",
       "urlType": "istituzionale",
-      "accessedAt": "2026-12-11",
-      "checkedAt": "2026-12-11"
+      "accessedAt": "2026-12-18",
+      "checkedAt": "2026-12-18"
     },
     {
       "id": "l214",

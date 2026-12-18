@@ -15,7 +15,7 @@
     "url": "andrea-lo-foco-en.html"
   },
   "datePublished": "2026-10-25",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-18",
   "verifiedAt": "2026-10-25",
   "sections": [
     {
@@ -172,7 +172,7 @@
           "cite": "Article 612-quater Criminal Code, introduced by Article 26 Law 132/2025"
         },
         {
-          "text": "Italy currently has no specific right of the artist over their own replica. Two bills would move in that direction. Bill S. 1644, communicated to the Senate on 11 September 2025, would give every person an exclusive right over their name, image, voice and facial expression, also when reproduced or simulated by artificial intelligence, but no further step appears after the committee sitting of 10 February 2026. Bill C. 3114, tabled in the Chamber of Deputies on 18 September 2026, amends the Copyright Law and also covers performers' voices and performances, and as of 11 December 2026 it had not yet been assigned to a committee.",
+          "text": "Italy currently has no specific right of the artist over their own replica. Two bills would move in that direction. Bill S. 1644, communicated to the Senate on 11 September 2025, would give every person an exclusive right over their name, image, voice and facial expression, also when reproduced or simulated by artificial intelligence, but no further step appears after the committee sitting of 10 February 2026. Bill C. 3114, tabled in the Chamber of Deputies on 18 September 2026, amends the Copyright Law and also covers performers' voices and performances, and as of 18 December 2026 it had not yet been assigned to a committee.",
           "refs": [
             "s1644",
             "c3114"
@@ -187,7 +187,7 @@
           "cite": "Article 4(1) and (2)(hh) Law 214/2026"
         },
         {
-          "text": "In Denmark, Parliament adopted on 3 December 2026 an amendment to the Copyright Act that protects appearance, voice and other personal characteristics against realistic digital imitations made without consent, including those generated with artificial intelligence. Caricature, satire, parody and criticism are in principle excluded, and performers obtain specific protection against digital imitations of their performances.",
+          "text": "In Denmark, Parliament adopted on 3 December 2026 an amendment to the Copyright Act, which became Act no. 1302 of 15 December 2026, that protects appearance, voice and other personal characteristics against realistic digital imitations made without consent, including those generated with artificial intelligence. Caricature, satire, parody and criticism are in principle excluded, and performers obtain specific protection against digital imitations of their performances.",
           "refs": [
             "dk"
           ],
@@ -354,8 +354,8 @@
       "short": "Bill S. 1644",
       "url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=59522",
       "urlType": "istituzionale",
-      "accessedAt": "2026-12-11",
-      "checkedAt": "2026-12-11"
+      "accessedAt": "2026-12-18",
+      "checkedAt": "2026-12-18"
     },
     {
       "id": "c3114",
@@ -364,18 +364,18 @@
       "short": "Bill C. 3114",
       "url": "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3114&sede=&tipo=",
       "urlType": "istituzionale",
-      "accessedAt": "2026-12-11",
-      "checkedAt": "2026-12-11"
+      "accessedAt": "2026-12-18",
+      "checkedAt": "2026-12-18"
     },
     {
       "id": "dk",
       "type": "legge",
-      "citation": "Folketing (Danish Parliament), bill L 49 2026-27 amending the Copyright Act (protection of personal characteristics), adopted at third reading on 3 December 2026",
+      "citation": "Folketing (Danish Parliament), bill L 49 2026-27 amending the Copyright Act (protection of personal characteristics), adopted at third reading on 3 December 2026, Act no. 1302 of 15 December 2026",
       "short": "Folketing, L 49 2026-27",
       "url": "https://www.ft.dk/samling/20261/lovforslag/L49/index.htm",
       "urlType": "istituzionale",
-      "accessedAt": "2026-12-11",
-      "checkedAt": "2026-12-11"
+      "accessedAt": "2026-12-18",
+      "checkedAt": "2026-12-18"
     },
     {
       "id": "l214",
