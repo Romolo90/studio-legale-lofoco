@@ -15,7 +15,7 @@
   <!-- Italian pages -->
   <url>
     <loc>https://studiolegalelofoco.com/notizie.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://studiolegalelofoco.com/notizie-en.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
@@ -153,6 +153,11 @@
   </url>
 
   <!-- NOVITA: generato da scripts/build-novita.js -->
+  <url>
+    <loc>https://studiolegalelofoco.com/novita/2026-12-16-tax-credit-investimenti-sale-cinematografiche-2025-domande-dd-4050.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.50</priority>
+  </url>
   <url>
     <loc>https://studiolegalelofoco.com/novita/2026-12-16-tax-credit-industrie-tecniche-post-produzione-2025-seconda-dd-4049.html</loc>
     <lastmod>2026-12-16</lastmod>
@@ -571,6 +576,11 @@
   <url>
     <loc>https://studiolegalelofoco.com/novita/2026-06-04-piano-potenziamento-sale-cinematografiche-2024-linea-4-giugno-2026.html</loc>
     <lastmod>2026-06-04</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/news/2026-12-16-cinema-theatre-investment-tax-credit-2025-directorial-decree-4050.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.50</priority>
   </url>
   <url>
