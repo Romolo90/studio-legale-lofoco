@@ -15,7 +15,7 @@
   <!-- Italian pages -->
   <url>
     <loc>https://studiolegalelofoco.com/notizie.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://studiolegalelofoco.com/notizie-en.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
@@ -153,6 +153,11 @@
   </url>
 
   <!-- NOVITA: generato da scripts/build-novita.js -->
+  <url>
+    <loc>https://studiolegalelofoco.com/novita/2026-12-21-contributi-automatici-2022-richieste-prorogate-22-gennaio-2027-dd-4103.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.50</priority>
+  </url>
   <url>
     <loc>https://studiolegalelofoco.com/novita/2026-12-16-tax-credit-investimenti-sale-cinematografiche-2025-domande-dd-4050.html</loc>
     <lastmod>2026-12-16</lastmod>
@@ -576,6 +581,11 @@
   <url>
     <loc>https://studiolegalelofoco.com/novita/2026-06-04-piano-potenziamento-sale-cinematografiche-2024-linea-4-giugno-2026.html</loc>
     <lastmod>2026-06-04</lastmod>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://studiolegalelofoco.com/news/2026-12-21-automatic-contributions-2022-applications-directorial-decree-4103.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.50</priority>
   </url>
   <url>
