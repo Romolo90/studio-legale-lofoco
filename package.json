@@ -38,9 +38,14 @@
   "license": "UNLICENSED",
   "devDependencies": {
     "clean-css-cli": "^5.6.2",
-    "html-validate": "^8.7.4",
+    "html-validate": "^10.9.0",
     "prettier": "^3.1.1",
     "stylelint": "^16.1.0",
     "terser": "^5.26.0"
+  },
+  "overrides": {
+    "html-validate": {
+      "glob": "^14.0.9"
+    }
   }
 }
