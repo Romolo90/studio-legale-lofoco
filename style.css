@@ -1851,9 +1851,9 @@ textarea:focus-visible {
   }
 }
 
-/* Fra il menu a scomparsa (≤768 px) e i ~1100 px le sei voci affiancate al nome dello
+/* Fra il menu a scomparsa (≤768 px) e i ~1280 px le sette voci affiancate al nome dello
    studio non ci stanno e allargavano la pagina: qui il menu passa su una seconda riga */
-@media (min-width: 769px) and (max-width: 1100px) {
+@media (min-width: 769px) and (max-width: 1279px) {
   .header {
     flex-wrap: wrap;
     row-gap: 0.75rem;
