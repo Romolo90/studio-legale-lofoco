@@ -1,0 +1,17 @@
+# Dossier fonti, pagina Contratti (24/12/2026)
+
+Testi letti su Normattiva, L. 633/1941 nel testo AKN vigente al 26/11/2026, uguale a quello del 01/12/2026 per tutti gli articoli citati. Art. 1331 c.c. letto su Normattiva il 24/12/2026.
+
+| Affermazione in pagina | Fonte |
+|---|---|
+| Trasmissione dei diritti provata per iscritto | art. 110 L. 633/1941 |
+| Remunerazione adeguata e proporzionata, nullità dei patti contrari, forfait solo per contributi accessori | art. 107, c. 2 |
+| Informazioni almeno semestrali, presunzione di inadeguatezza | art. 110-quater, c. 1 e 4 |
+| Remunerazione ulteriore, salvi gli accordi collettivi | art. 110-quinquies, c. 1 |
+| Risoluzione o revoca dell'esclusiva per mancato sfruttamento | art. 110-septies |
+| Compensi irrinunciabili | artt. 46, c. 4, 46-bis, c. 4, 84, c. 4 |
+| Contratti conclusi fino al 6 giugno 2021 fatti salvi | art. 3, c. 1, D.Lgs. 177/2021, dalle note Normattiva |
+| Consenso per il ritratto ed eccezioni | artt. 96 e 97 |
+| Opzione | art. 1331 c.c. |
+
+Non citato l'art. 119, che riguarda il contratto di edizione.
