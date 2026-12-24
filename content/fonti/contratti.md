@@ -13,5 +13,13 @@ Testi letti su Normattiva, L. 633/1941 nel testo AKN vigente al 26/11/2026, ugua
 | Contratti conclusi fino al 6 giugno 2021 fatti salvi | art. 3, c. 1, D.Lgs. 177/2021, dalle note Normattiva |
 | Consenso per il ritratto ed eccezioni | artt. 96 e 97 |
 | Opzione | art. 1331 c.c. |
+| Facoltà del produttore di adattare le opere utilizzate | art. 47, c. 1 |
+| Menzione degli autori nella proiezione | art. 48 |
+| Tre anni per completare e tre per proiettare | art. 50 |
+| Diritti morali, inalienabilità, modifiche accettate | artt. 20 e 22 |
+| Presunzione di cessione degli interpreti, salvo diversa volontà | art. 84, c. 1 |
+| Abuso dell'immagine altrui | art. 10 c.c. |
+
+Da verificare a mano, non affermato in pagina, gli orientamenti di giurisprudenza su portata dell'art. 110 (forma di prova, opere su commissione) e sul rapporto fra art. 50 e art. 110-septies.
 
 Non citato l'art. 119, che riguarda il contratto di edizione.
