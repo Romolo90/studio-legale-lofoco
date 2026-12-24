@@ -20,6 +20,6 @@ Testi letti su Normattiva, L. 633/1941 nel testo AKN vigente al 26/11/2026, ugua
 | Presunzione di cessione degli interpreti, salvo diversa volontà | art. 84, c. 1 |
 | Abuso dell'immagine altrui | art. 10 c.c. |
 
-Giurisprudenza (24/12/2026). La frase sulle opere create su incarico poggia sulla massima di Cass. 18633/2017 e sulle massime di Trib. Firenze 27/03/2023 e Trib. Torino 05/05/2026. Testi integrali da leggere, per questo in pagina non ci sono estremi. Sul rapporto fra art. 50 e art. 110-septies nessuna pronuncia trovata, la pagina dice solo che esistono entrambe.
+Giurisprudenza (24/12/2026), testi letti in copie non ufficiali. Cass. 18633/2017 (par. 2.3, format televisivo, art. 110 non applicabile all'appalto) e Cass. ord. 19335/2022 (par. 5.4-5.7, serve che la creazione dell'opera sia oggetto del contratto). Cass. 13171/2016 non letta, richiamata da entrambe. Art. 4 L. 81/2017 letto su Normattiva il 24/12/2026, il capo non si applica agli imprenditori (art. 1, c. 2). Sul rapporto fra art. 50 e art. 110-septies nessuna pronuncia trovata.
 
 Non citato l'art. 119, che riguarda il contratto di edizione.
