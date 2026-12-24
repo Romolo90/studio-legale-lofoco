@@ -20,6 +20,6 @@ Testi letti su Normattiva, L. 633/1941 nel testo AKN vigente al 26/11/2026, ugua
 | Presunzione di cessione degli interpreti, salvo diversa volontà | art. 84, c. 1 |
 | Abuso dell'immagine altrui | art. 10 c.c. |
 
-Da verificare a mano, non affermato in pagina, gli orientamenti di giurisprudenza su portata dell'art. 110 (forma di prova, opere su commissione) e sul rapporto fra art. 50 e art. 110-septies.
+Giurisprudenza (24/12/2026). La frase sulle opere create su incarico poggia sulla massima di Cass. 18633/2017 e sulle massime di Trib. Firenze 27/03/2023 e Trib. Torino 05/05/2026. Testi integrali da leggere, per questo in pagina non ci sono estremi. Sul rapporto fra art. 50 e art. 110-septies nessuna pronuncia trovata, la pagina dice solo che esistono entrambe.
 
 Non citato l'art. 119, che riguarda il contratto di edizione.
