@@ -129,9 +129,47 @@
       const form = document.querySelector('.contact-form');
       if (form) {
         // Submits blocked by native `required` validation never fire the event at all.
-        form.addEventListener('submit', e => {
+        // Formspree honours the `_next` redirect only on paid plans, so the form is sent in
+        // the background and the page moves to our own confirmation page by itself. If that
+        // fails for any reason (anti-spam check, network, timeout) the browser sends the form
+        // the ordinary way: a possible duplicate is better than a lost message.
+        form.addEventListener('submit', async e => {
           if (e.defaultPrevented) return;
+          e.preventDefault();
+          if (form.dataset.sending) return;
+          form.dataset.sending = 'true';
+          const button = form.querySelector('[type="submit"]');
+          if (button) button.disabled = true;
+
+          const controller = new AbortController();
+          const timer = setTimeout(() => controller.abort(), 15000);
+          let sent = false;
+          try {
+            const response = await fetch(form.action, {
+              method: 'POST',
+              body: new FormData(form),
+              headers: { Accept: 'application/json' },
+              signal: controller.signal
+            });
+            sent = response.ok;
+          } catch {
+            sent = false;
+          }
+          clearTimeout(timer);
+
           trackEvent('generate_lead', { method: 'contact_form' });
+          if (sent) {
+            window.location.assign(form.elements._next.value);
+          } else {
+            HTMLFormElement.prototype.submit.call(form);
+          }
+        });
+
+        // Coming back with the browser's Back button must not leave the form locked.
+        window.addEventListener('pageshow', () => {
+          delete form.dataset.sending;
+          const button = form.querySelector('[type="submit"]');
+          if (button) button.disabled = false;
         });
       }
 
