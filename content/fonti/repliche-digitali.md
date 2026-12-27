@@ -35,6 +35,7 @@ Base: elaborato finale del Master di II livello Roma Tre di Andrea Lo Foco, «Le
 |---|---|---|
 | `s1644` | DDL S. 1644, artt. 1-3, sito del Senato | letto; vieta anche di realizzare la simulazione senza consenso, danno presunto salva prova contraria; ultimo passaggio 10/02/2026 |
 | `c2579` | PDL C. 2579, art. 1 (nuovo art. 96-bis L. 633/1941) | letto; diritto «personale, inalienabile e irrinunciabile», consenso scritto a pena di nullità; Commissione Giustizia dal 3/11/2025 |
+| `c2601` | PDL C. 2601, art. 5 | letto; diritto esclusivo su immagine e voce, cinquanta anni dopo la morte a favore di eredi o persone indicate per testamento; Commissioni riunite I e IX dal 10/12/2025 |
 | `c3114` | PDL C. 3114, scheda dell'iter | al 28/12/2026 «Da assegnare»; testo non letto |
 | `dk-1302` | Legge danese n. 1302/2026, retsinformation.dk | letta in danese; § 2, in vigore dal 1/1/2027 |
 | `cass-24007` | Cass., sez. I civ., ord. n. 24007/2023 | letta, punti 8.1 e 8.2; riguarda un nome, l'estensione alla voce è dichiarata nostra |

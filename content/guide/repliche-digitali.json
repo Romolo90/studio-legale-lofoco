@@ -172,13 +172,14 @@
           "cite": "art. 612-quater c.p., introdotto dall'art. 26 L. 132/2025"
         },
         {
-          "text": "Un diritto specifico dell'artista sulla propria replica, in Italia, oggi manca. Tre proposte di legge andrebbero in questa direzione. Il disegno di legge S. 1644, comunicato al Senato l'11 settembre 2025, riconoscerebbe a ogni persona un diritto esclusivo su nome, immagine, voce ed espressione facciale anche quando sono riprodotti o simulati con l'intelligenza artificiale. Vieterebbe già di realizzare la simulazione senza consenso, non solo di diffonderla, e presumerebbe il danno salva prova contraria, ma dopo la seduta in commissione del 10 febbraio 2026 non risultano altri passaggi. La proposta C. 2579, assegnata alla Commissione Giustizia della Camera dal 3 novembre 2025, qualificherebbe come inalienabile il diritto di ogni persona sulla propria immagine e sulla propria voce e chiederebbe un consenso scritto a pena di nullità. La proposta C. 3114, presentata alla Camera il 18 settembre 2026, interviene sulla legge sul diritto d'autore e riguarda anche la voce e la prestazione degli interpreti, e al 28 dicembre 2026 risultava ancora da assegnare a una commissione.",
+          "text": "Un diritto specifico dell'artista sulla propria replica, in Italia, oggi manca. Quattro proposte di legge andrebbero in questa direzione. Il disegno di legge S. 1644, comunicato al Senato l'11 settembre 2025, riconoscerebbe a ogni persona un diritto esclusivo su nome, immagine, voce ed espressione facciale anche quando sono riprodotti o simulati con l'intelligenza artificiale. Vieterebbe già di realizzare la simulazione senza consenso, non solo di diffonderla, e presumerebbe il danno salva prova contraria, ma dopo la seduta in commissione del 10 febbraio 2026 non risultano altri passaggi. La proposta C. 2579, assegnata alla Commissione Giustizia della Camera dal 3 novembre 2025, qualificherebbe come inalienabile il diritto di ogni persona sulla propria immagine e sulla propria voce e chiederebbe un consenso scritto a pena di nullità. La proposta C. 2601, assegnata alle Commissioni riunite Affari costituzionali e Trasporti della Camera dal 10 dicembre 2025, riconoscerebbe a ogni persona un diritto esclusivo sullo sfruttamento economico della propria immagine e della propria voce, anche quando sono riprodotte artificialmente, per tutta la vita e per i cinquanta anni successivi alla morte, a favore degli eredi o di chi è indicato per testamento. La proposta C. 3114, presentata alla Camera il 18 settembre 2026, interviene sulla legge sul diritto d'autore e riguarda anche la voce e la prestazione degli interpreti, e al 28 dicembre 2026 risultava ancora da assegnare a una commissione.",
           "refs": [
             "s1644",
             "c2579",
+            "c2601",
             "c3114"
           ],
-          "cite": "DDL S. 1644, artt. 1, 2 e 3; PDL C. 2579, art. 1; PDL C. 3114"
+          "cite": "DDL S. 1644, artt. 1, 2 e 3; PDL C. 2579, art. 1; PDL C. 2601, art. 5; PDL C. 3114"
         },
         {
           "text": "Una prima indicazione arriva dalla riforma del cinema. La L. 214/2026, in vigore dal 9 dicembre 2026, delega il Governo a disciplinare l'uso dei sistemi di intelligenza artificiale nelle opere cinematografiche e audiovisive, garantendo la trasparenza, il consenso per l'utilizzo delle prestazioni artistiche e la tutela dei diritti. È un criterio di delega e non una regola già applicabile, perché tutto dipenderà dai decreti legislativi, attesi entro ventiquattro mesi.",
@@ -410,6 +411,16 @@
       "citation": "Camera dei deputati, XIX legislatura, proposta di legge C. 2579, presentata il 3 settembre 2025, art. 1, che introdurrebbe l'art. 96-bis nella legge 22 aprile 1941, n. 633, testo e scheda dell'iter",
       "short": "PDL C. 2579",
       "url": "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2579&sede=&tipo=",
+      "urlType": "istituzionale",
+      "accessedAt": "2026-12-28",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "c2601",
+      "type": "legge",
+      "citation": "Camera dei deputati, XIX legislatura, proposta di legge C. 2601, presentata il 16 settembre 2025, art. 5, testo e scheda dell'iter",
+      "short": "PDL C. 2601",
+      "url": "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2601&sede=&tipo=",
       "urlType": "istituzionale",
       "accessedAt": "2026-12-28",
       "checkedAt": "2026-12-28"
