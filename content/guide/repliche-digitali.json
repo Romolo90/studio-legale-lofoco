@@ -15,7 +15,7 @@
     "url": "andrea-lo-foco.html"
   },
   "datePublished": "2026-10-25",
-  "dateModified": "2026-12-18",
+  "dateModified": "2026-12-28",
   "verifiedAt": "2026-10-25",
   "sections": [
     {
@@ -172,12 +172,13 @@
           "cite": "art. 612-quater c.p., introdotto dall'art. 26 L. 132/2025"
         },
         {
-          "text": "Un diritto specifico dell'artista sulla propria replica, in Italia, oggi manca. Due proposte di legge andrebbero in questa direzione. Il disegno di legge S. 1644, comunicato al Senato l'11 settembre 2025, riconoscerebbe a ogni persona un diritto esclusivo su nome, immagine, voce ed espressione facciale anche quando sono riprodotti o simulati con l'intelligenza artificiale, ma dopo la seduta in commissione del 10 febbraio 2026 non risultano altri passaggi. La proposta C. 3114, presentata alla Camera il 18 settembre 2026, interviene sulla legge sul diritto d'autore e riguarda anche la voce e la prestazione degli interpreti, e al 18 dicembre 2026 non era ancora assegnata a una commissione.",
+          "text": "Un diritto specifico dell'artista sulla propria replica, in Italia, oggi manca. Tre proposte di legge andrebbero in questa direzione. Il disegno di legge S. 1644, comunicato al Senato l'11 settembre 2025, riconoscerebbe a ogni persona un diritto esclusivo su nome, immagine, voce ed espressione facciale anche quando sono riprodotti o simulati con l'intelligenza artificiale. Vieterebbe già di realizzare la simulazione senza consenso, non solo di diffonderla, e presumerebbe il danno salva prova contraria, ma dopo la seduta in commissione del 10 febbraio 2026 non risultano altri passaggi. La proposta C. 2579, assegnata alla Commissione Giustizia della Camera dal 3 novembre 2025, qualificherebbe come inalienabile il diritto di ogni persona sulla propria immagine e sulla propria voce e chiederebbe un consenso scritto a pena di nullità. La proposta C. 3114, presentata alla Camera il 18 settembre 2026, interviene sulla legge sul diritto d'autore e riguarda anche la voce e la prestazione degli interpreti, e al 28 dicembre 2026 risultava ancora da assegnare a una commissione.",
           "refs": [
             "s1644",
+            "c2579",
             "c3114"
           ],
-          "cite": "DDL S. 1644; PDL C. 3114"
+          "cite": "DDL S. 1644, artt. 1, 2 e 3; PDL C. 2579, art. 1; PDL C. 3114"
         },
         {
           "text": "Una prima indicazione arriva dalla riforma del cinema. La L. 214/2026, in vigore dal 9 dicembre 2026, delega il Governo a disciplinare l'uso dei sistemi di intelligenza artificiale nelle opere cinematografiche e audiovisive, garantendo la trasparenza, il consenso per l'utilizzo delle prestazioni artistiche e la tutela dei diritti. È un criterio di delega e non una regola già applicabile, perché tutto dipenderà dai decreti legislativi, attesi entro ventiquattro mesi.",
@@ -187,11 +188,12 @@
           "cite": "art. 4, cc. 1 e 2, lett. hh), L. 214/2026"
         },
         {
-          "text": "In Danimarca il Parlamento ha approvato il 3 dicembre 2026 una modifica della legge sul diritto d'autore, divenuta la legge n. 1302 del 15 dicembre 2026, che protegge aspetto, voce e altre caratteristiche personali dalle imitazioni digitali realistiche fatte senza consenso, comprese quelle generate con l'intelligenza artificiale. Caricatura, satira, parodia e critica restano in linea di principio escluse, e gli artisti interpreti ottengono una protezione specifica contro le imitazioni digitali delle loro prestazioni.",
+          "text": "In Danimarca il Parlamento ha approvato il 3 dicembre 2026 una modifica della legge sul diritto d'autore, divenuta la legge n. 1302 del 15 dicembre 2026, che protegge aspetto, voce e altre caratteristiche personali dalle imitazioni digitali realistiche fatte senza consenso, comprese quelle generate con l'intelligenza artificiale. Caricatura, satira, parodia e critica restano in linea di principio escluse, e gli artisti interpreti ottengono una protezione specifica contro le imitazioni digitali delle loro prestazioni. La legge si applica dal 1° gennaio 2027.",
           "refs": [
+            "dk-1302",
             "dk"
           ],
-          "cite": "Folketing, L 49 2026-27"
+          "cite": "Legge danese n. 1302/2026, §§ 1 e 2; Folketing, L 49 2026-27"
         }
       ]
     },
@@ -212,11 +214,26 @@
           "refs": []
         },
         {
-          "text": "Va decisa anche la sorte della replica dopo la morte dell'interprete. I diritti sui dati personali delle persone decedute possono essere esercitati da chi ha un interesse proprio, da chi agisce a tutela dell'interessato come suo mandatario o per ragioni familiari meritevoli di protezione. L'interessato può vietarlo con una dichiarazione scritta solo per i servizi della società dell'informazione offerti direttamente, quindi il resto va regolato nel contratto.",
+          "text": "Il consenso all'uso commerciale dell'immagine o del nome resta revocabile, ma la revoca ha un costo. Secondo la Cassazione chi la esercita impedisce gli usi successivi e può essere tenuto a risarcire la controparte. Se l'accordo è oneroso, inoltre, il compenso deve essere determinato o almeno determinabile. La decisione riguardava un nome, e a nostro avviso le stesse cautele valgono per la voce e per la replica.",
           "refs": [
-            "codice-privacy"
+            "cass-24007"
           ],
-          "cite": "art. 2-terdecies d.lgs. 196/2003"
+          "cite": "Cass., sez. I civ., ord. n. 24007/2023"
+        },
+        {
+          "text": "Chi chiede il credito d'imposta per la produzione ha un vincolo in più. I contratti con interpreti ed esecutori devono contenere, a pena di inammissibilità, clausole che consentano loro di non assentire allo sfruttamento della propria immagine o prestazione professionale da parte di sistemi di intelligenza artificiale. Conviene verificarlo prima di firmare, non al momento della domanda.",
+          "refs": [
+            "di-225-2024"
+          ],
+          "cite": "art. 7, c. 6, D.I. 225/2024"
+        },
+        {
+          "text": "Va decisa anche la sorte della replica dopo la morte dell'interprete. I diritti sui dati personali delle persone decedute possono essere esercitati da chi ha un interesse proprio, da chi agisce a tutela dell'interessato come suo mandatario o per ragioni familiari meritevoli di protezione. L'interessato può vietarlo con una dichiarazione scritta solo per i servizi della società dell'informazione offerti direttamente, quindi il resto va regolato nel contratto. Per il ritratto vale una regola diversa. Dopo la morte dell'interprete serve anche il consenso dei familiari indicati dalla legge, salvo che la sua volontà risulti da un atto scritto.",
+          "refs": [
+            "codice-privacy",
+            "lda"
+          ],
+          "cite": "art. 2-terdecies d.lgs. 196/2003; artt. 93 e 96 L. 633/1941"
         },
         {
           "text": "Infine, l'obbligo di dichiarare il contenuto generato grava su chi utilizza il sistema. Nei rapporti fra produzione, fornitori tecnici e piattaforme conviene stabilire chi appone la dichiarazione e in quale forma, soprattutto per le opere destinate alla sala o allo streaming.",
@@ -310,7 +327,7 @@
     {
       "id": "lda",
       "type": "legge",
-      "citation": "Legge 22 aprile 1941, n. 633, artt. 70-ter, 70-quater, 70-septies, 80, 81, 96 e 97",
+      "citation": "Legge 22 aprile 1941, n. 633, artt. 70-ter, 70-quater, 70-septies, 80, 81, 93, 96 e 97",
       "short": "L. 633/1941",
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633",
       "urlType": "primaria",
@@ -354,8 +371,8 @@
       "short": "DDL S. 1644",
       "url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=59522",
       "urlType": "istituzionale",
-      "accessedAt": "2026-12-18",
-      "checkedAt": "2026-12-18"
+      "accessedAt": "2026-12-28",
+      "checkedAt": "2026-12-28"
     },
     {
       "id": "c3114",
@@ -364,8 +381,8 @@
       "short": "PDL C. 3114",
       "url": "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=3114&sede=&tipo=",
       "urlType": "istituzionale",
-      "accessedAt": "2026-12-18",
-      "checkedAt": "2026-12-18"
+      "accessedAt": "2026-12-28",
+      "checkedAt": "2026-12-28"
     },
     {
       "id": "dk",
@@ -386,6 +403,46 @@
       "urlType": "primaria",
       "accessedAt": "2026-12-11",
       "checkedAt": "2026-12-11"
+    },
+    {
+      "id": "c2579",
+      "type": "legge",
+      "citation": "Camera dei deputati, XIX legislatura, proposta di legge C. 2579, presentata il 3 settembre 2025, art. 1, che introdurrebbe l'art. 96-bis nella legge 22 aprile 1941, n. 633, testo e scheda dell'iter",
+      "short": "PDL C. 2579",
+      "url": "https://www.camera.it/leg19/126?tab=&leg=19&idDocumento=2579&sede=&tipo=",
+      "urlType": "istituzionale",
+      "accessedAt": "2026-12-28",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "dk-1302",
+      "type": "legge",
+      "citation": "Danimarca, legge n. 1302 del 15 dicembre 2026, di modifica della legge sul diritto d'autore, testo ufficiale in lingua danese",
+      "short": "Legge danese n. 1302/2026",
+      "url": "https://www.retsinformation.dk/eli/lta/2026/1302",
+      "urlType": "istituzionale",
+      "accessedAt": "2026-12-28",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "cass-24007",
+      "type": "giurisprudenza",
+      "citation": "Corte di cassazione, sez. I civile, ordinanza 7 agosto 2023, n. 24007, punti 8.1 e 8.2, consultabile nella banca dati SentenzeWeb",
+      "short": "Cass. n. 24007/2023",
+      "url": "https://www.italgiure.giustizia.it/sncass/",
+      "urlType": "istituzionale",
+      "accessedAt": "2026-12-28",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "di-225-2024",
+      "type": "dm",
+      "citation": "D.I. MiC-MEF 10 luglio 2024, rep. n. 225, art. 7, comma 6, invariato nel testo coordinato della DGCA con le modifiche del D.I. 141/2025 e del D.I. 281/2026",
+      "short": "D.I. 225/2024",
+      "url": "https://cinema.cultura.gov.it/wp-content/uploads/2024/09/rep_-225___DM_MIC_MEF_nuovo_tax_credit_produzione_ex_art_15_L_220_2016___Decreto_controfirmato_Ministro.pdf",
+      "urlType": "primaria",
+      "accessedAt": "2026-12-28",
+      "checkedAt": "2026-12-28"
     }
   ],
   "novitaCorrelate": {

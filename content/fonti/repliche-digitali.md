@@ -28,3 +28,15 @@ Base: elaborato finale del Master di II livello Roma Tre di Andrea Lo Foco, «Le
 - La tesi che il trattamento a fini generativi non ricada nel divieto dell'art. 9 è dichiarata come «a nostro avviso», con la posizione più cauta del Garante accanto.
 - Nessun riferimento ai casi americani (Tennessee, California): le fonti non sono state riscontrate il 25/10 (leginfo.legislature.ca.gov risponde 403).
 - Nessuna clausola o modello contrattuale (regola di `_SCHEMA.md`): la sezione sui contratti descrive le scelte da fare, non come scriverle.
+
+## Aggiornamento del 28/12/2026
+
+| id | Fonte | Esito |
+|---|---|---|
+| `s1644` | DDL S. 1644, artt. 1-3, sito del Senato | letto; vieta anche di realizzare la simulazione senza consenso, danno presunto salva prova contraria; ultimo passaggio 10/02/2026 |
+| `c2579` | PDL C. 2579, art. 1 (nuovo art. 96-bis L. 633/1941) | letto; diritto «personale, inalienabile e irrinunciabile», consenso scritto a pena di nullità; Commissione Giustizia dal 3/11/2025 |
+| `c3114` | PDL C. 3114, scheda dell'iter | al 28/12/2026 «Da assegnare»; testo non letto |
+| `dk-1302` | Legge danese n. 1302/2026, retsinformation.dk | letta in danese; § 2, in vigore dal 1/1/2027 |
+| `cass-24007` | Cass., sez. I civ., ord. n. 24007/2023 | letta, punti 8.1 e 8.2; riguarda un nome, l'estensione alla voce è dichiarata nostra |
+| `di-225-2024` | D.I. 225/2024, art. 7, c. 6 | letto nel testo coordinato DGCA 2026 (privo di valore giuridico) |
+| `lda` | L. 633/1941, artt. 93 e 96 | letti |
